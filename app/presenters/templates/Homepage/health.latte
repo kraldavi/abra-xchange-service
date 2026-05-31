@@ -1,0 +1,23 @@
+{layout '../@layout.latte'}
+
+{block title}Health check{/block}
+
+{block content}
+<main>
+	<h1>Xchange health check</h1>
+
+	{if $pingOk}
+		<div class="alert alert--ok" role="status">
+			<p class="alert__title">Connection OK</p>
+			<p class="alert__message">{$pingMessage}</p>
+		</div>
+	{else}
+		<div class="alert alert--error" role="alert">
+			<p class="alert__title">Connection failed</p>
+			<p class="alert__message">{$pingMessage}</p>
+		</div>
+	{/if}
+
+	<p><a n:href="default">← Back to overview</a></p>
+</main>
+{/block}

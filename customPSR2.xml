@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<ruleset name="customPSR2">
+    <description>PSR-2 (legacy ruleset name).</description>
+    <file>app</file>
+    <rule ref="PSR2"/>
+    <rule ref="PSR1.Classes.ClassDeclaration.MultipleClasses">
+        <severity>0</severity>
+    </rule>
+</ruleset>

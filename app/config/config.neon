@@ -1,0 +1,39 @@
+parameters:
+
+
+application:
+	errorPresenter: Error
+	mapping:
+		*: App\Presenters\*Presenter
+
+
+session:
+	expiration: 14 days
+
+
+services:
+    router: App\Router\RouterFactory::createRouter
+    - App\Service\XchangeFulfillmentService
+    - App\Model\StoreBatchModel
+    - App\Model\StoreCardModel
+    - App\Model\StoreSubCardModel
+    - App\Model\ReceiptCardModel
+    - App\Model\IssuedOrderModel
+    - App\Model\ReceivedOrdersModel
+    - App\Model\SuppliersModel
+    - App\Xchange\Model\PingModel(%xchangeConnection%)
+    - App\Xchange\Model\ReserveModel(%xchangeConnection%, %cc%)
+    - App\Xchange\Model\VoidModel(%xchangeConnection%)
+    - App\Xchange\Model\FinalizeModel(%xchangeConnection%)
+    - App\Xchange\Model\VendorPrepayModel(%xchangeConnection%)
+
+
+extensions:
+	abraConnection: AbraApi\DI\AbraApiExtension
+	console: Kdyby\Console\DI\ConsoleExtension
+
+console:
+	url: http://localhost
+	commands:
+		- App\Cron\CheckXchangeCommand
+		- App\Cron\TestXchangeApiCommand

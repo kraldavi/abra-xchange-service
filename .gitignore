@@ -1,0 +1,8 @@
+app/config/config.local.neon
+vendor
+temp
+log
+.phpstan
+.idea
+*.Zone.Identifier
+auth.json

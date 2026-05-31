@@ -1,0 +1,19 @@
+# Test environment – copy to config.local.neon and fill in the values.
+
+parameters:
+    cc:
+        ccName: ''
+        ccExpiry: ''
+        ccNumber: ''
+        ccEmail: ''
+        ccType: ''
+    xchangeConnection:
+        host: 'https://xchangemarketb2b.com/.../TMPSAND_Ver3_1_NEWS3.asmx?WSDL'
+        userName: 'your-user'
+        password: 'your-password'
+
+abraConnection:
+    host: 'http://localhost:8091'
+    database: 'DM-TEST-API'
+    userName: 'API_USER'
+    password: 'your-password'

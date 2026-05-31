@@ -1,0 +1,24 @@
+{layout '../@layout.latte'}
+
+{block title}ABRA ↔ Xchange Integration{/block}
+
+{block content}
+<main>
+	<h1>ABRA ↔ Xchange</h1>
+	<p>
+		Automated purchase of software licenses between the <strong>ABRA</strong> ERP
+		and the <strong>Xchange</strong> distribution platform.
+	</p>
+
+	<h2>Workflow</h2>
+	<ol>
+		<li>Monitor stock cards flagged for Xchange</li>
+		<li>Verify paid received order</li>
+		<li>Create issued purchase order in ABRA</li>
+		<li>Reserve and finalize license via Xchange</li>
+		<li>Write serial number to goods receipt</li>
+	</ol>
+
+	<p><a n:href="health">Health check (Xchange)</a></p>
+</main>
+{/block}

@@ -1,0 +1,17 @@
+version: '3.4'
+
+services:
+
+  webserver:
+    build:
+      context: ./docker
+    container_name: abra-xchange-demo
+    tty: true
+    stdin_open: true
+    restart: always
+    ports:
+      - "8380:80"
+    volumes:
+      - ./:/var/www/html
+
+

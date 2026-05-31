@@ -1,0 +1,20 @@
+# Copy to app/config/config.local.neon and fill in the values.
+# cp app/config/config.local.neon.dist app/config/config.local.neon
+
+parameters:
+    cc:
+        ccName: ''
+        ccExpiry: ''
+        ccNumber: ''
+        ccEmail: ''
+        ccType: ''
+    xchangeConnection:
+        host: 'https://xchangemarketb2b.com/.../service.asmx?WSDL'
+        userName: 'your-xchange-user'
+        password: 'your-xchange-password'
+
+abraConnection:
+    host: 'http://localhost:8091'
+    database: 'YOUR-ABRA-DATABASE'
+    userName: 'API_USER'
+    password: 'your-abra-password'

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{ifset title}{include title|stripHtml} | {/ifset}ABRA Xchange</title>
+	<style>
+		:root {
+			--text: #1a1a1a;
+			--muted: #5c5c5c;
+			--ok: #0a7a2f;
+			--ok-bg: #eef8f1;
+			--ok-border: #b8e6c8;
+			--err: #9b1c1c;
+			--err-bg: #fdf4f4;
+			--err-border: #f0c4c4;
+		}
+		body {
+			margin: 0;
+			font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+			color: var(--text);
+			background: #fafafa;
+			line-height: 1.55;
+		}
+		main {
+			max-width: 42rem;
+			margin: 2rem auto;
+			padding: 0 1rem 2rem;
+		}
+		a { color: #1565c0; }
+		.alert {
+			border-radius: 8px;
+			padding: 1rem 1.15rem;
+			border: 1px solid transparent;
+			margin: 1rem 0;
+		}
+		.alert__title {
+			font-weight: 600;
+			margin: 0 0 0.5rem;
+		}
+		.alert__message {
+			margin: 0;
+			white-space: pre-wrap;
+			overflow-wrap: anywhere;
+			word-break: break-word;
+			font-size: 0.95rem;
+			line-height: 1.5;
+		}
+		.alert--ok {
+			background: var(--ok-bg);
+			border-color: var(--ok-border);
+			color: var(--ok);
+		}
+		.alert--ok .alert__message { color: var(--text); }
+		.alert--error {
+			background: var(--err-bg);
+			border-color: var(--err-border);
+			color: var(--err);
+		}
+		.alert--error .alert__message { color: var(--text); }
+	</style>
+</head>
+<body>
+	{include content}
+</body>
+</html>
